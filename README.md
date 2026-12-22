@@ -1,5 +1,7 @@
 # HidrateGlasses iOS
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 An iOS companion app that bridges HidrateSpark smart water bottles to Rokid AR glasses, showing real-time hydration data in your field of view.
 
 ## Architecture Overview
